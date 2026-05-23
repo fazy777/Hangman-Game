@@ -2,9 +2,6 @@
 
 A modern console-based **Hangman** game written in Java, featuring a rich vocabulary, beautiful ASCII art, and engaging gameplay.
 
-![Hangman Demo](https://via.placeholder.com/800x400/0A2540/00FFAA?text=Hangman+Game+Demo)  
-*(Replace with actual screenshot/gif later)*
-
 ## ✨ Features
 
 - **50+ Premium Words** — From "Nebula" to "Serendipity"
